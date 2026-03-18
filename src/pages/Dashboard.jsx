@@ -86,19 +86,19 @@ const Dashboard = () => {
                 <UserSelector users={users} setSelectedUser={setSelectedUser} deleteUser={deleteUser} />
             ) : (
                 <>
-                    <Movies
-                        title="🔥 All Movies"
-                        movies={movies}
-                        onClick={likeMovie}
-                        onDelete={deleteMovie}
-                    />
-
                     {playlist.length > 0 && (
                         <Movies
                             title="❤️ Your Playlist"
                             movies={playlist}
                         />
                     )}
+
+                    <Movies
+                        title="🔥 All Movies"
+                        movies={movies}
+                        onClick={likeMovie}
+                        onDelete={deleteMovie}
+                    />
                 </>
             )}
         </div>
